@@ -1,4 +1,6 @@
-# idk
+# using locorobo, we coded it to be able to transverse through a maze, my speed was 14 seconds. It prevents wall collisions and detects clear pathways
+
+
 # Module Imports
 from LocoXtreme import Connection
 from LocoXtreme import LocoXtreme
